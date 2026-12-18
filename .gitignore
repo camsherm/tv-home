@@ -1,0 +1,16 @@
+# Media for your own TV
+/theme/wallpaper.jpg
+/theme/wallpapers/
+/photos/
+/recordings/
+/screenshots/
+
+# Device and local workspace files
+/.env
+/.env.*
+/local/
+/backups/
+/logs/
+*.local.json
+*.log
+.DS_Store
