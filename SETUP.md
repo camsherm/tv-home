@@ -1,6 +1,6 @@
 # Set up TV Home
 
-The starter theme runs on compatible Android TV and Google TV devices with the Clean Your TV launcher installed. Clean Your TV is an open-source launcher by Gathin and contributors. Use its [official setup guide](https://cleanyour.tv/) to confirm your model, set up device debugging, and install the launcher. Have its rollback steps ready before switching the device’s default Home app.
+The starter theme requires a compatible Android TV or Google TV device and the Clean Your TV launcher. Its [installation guide](https://cleanyour.tv/) covers model compatibility, device debugging, and restoring the original Home app.
 
 ## Apply the theme
 

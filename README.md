@@ -2,7 +2,7 @@
 
 I used Claude Code to turn a cluttered TV home screen into a launcher built around the apps I use. I wanted an Apple TV–inspired layout that felt quick with the remote.
 
-![The finished TV Home launcher on the TV, showing the app dock](docs/tv-home-after.png)
+![TV Home running on the TV with its aerial wallpaper, app dock, and Game Day card](docs/tv-home-after.png)
 
 ## How I built it
 
