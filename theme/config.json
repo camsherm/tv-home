@@ -1,0 +1,11 @@
+{
+  "columns": 6,
+  "dock_row": true,
+  "dock_glass": true,
+  "dock_even_padding": true,
+  "focus_overshoot": false,
+  "ambient_glow": false,
+  "background_color": "#122024",
+  "wallpaper_dim": 18,
+  "app_library": true
+}
